@@ -26,7 +26,7 @@ Model rankings can change across harnesses in reported experiments. Hold tasks, 
 
 Evaluate representative speech across utterances, long meetings, speakers and noise. Fine-tuning does not guarantee improvement. Use comparable WER/CER, speed and robust validation.
 
-[Original review](https://www.linkedin.com/pulse/open-asr-leaderboard-what-should-persian-whisper-actually-halakoo-ngr8e/) · [Primary source cited in review](https://arxiv.org/abs/2510.06961v4)
+[Original review](https://www.linkedin.com/pulse/open-asr-leaderboard-what-should-persian-whisper-actually-halakoo-ngr8e/) · [Primary source cited in review](https://arxiv.org/abs/2510.06961v4) · [Kaggle companion lab (synthetic, unexecuted)](https://www.kaggle.com/code/asheghsadwarrior/persian-asr-evaluation-wer-and-cer-lab)
 
 ## ProAct: agentic lookahead in interactive environments
 
