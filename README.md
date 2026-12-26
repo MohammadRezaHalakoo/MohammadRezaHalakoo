@@ -18,6 +18,12 @@ I design and evaluate practical AI systems, with a focus on Persian speech intel
 | **Engineering Project Lab** | Small usable software demos, documented implementation and case studies | [Project lab](https://mohammadrezahalakoo.github.io/projects/) · [Portfolio source](https://github.com/MohammadRezaHalakoo/mohammadrezahalakoo.github.io) |
 | **Aerial object detection** | Computer vision and oriented bounding-box experiments | [Repository](https://github.com/MohammadRezaHalakoo/Yolo_Aerial_Detection) |
 
+## Selected project case study (private source)
+
+| Project | Role and scope | Explore |
+| :--- | :--- | :--- |
+| **Ministry of Interior** | End-to-end software engineering: scenario/UI/UX, frontend, backend, APIs, DevOps, on-site deployment and operations | [Bilingual case study, illustrative GIF and contribution map](case-studies/ministry-of-interior/README.md) |
+
 ## Technical interests
 
 | Area | Focus |
