@@ -4,6 +4,16 @@ MohammadReza Halakoo · AI R&D Engineer
 
 Public research notes adapted from my published LinkedIn reviews. These are brief engineering perspectives, not claims of authorship of the underlying papers. Research-reported findings and practical questions are distinguished; no independent replication is implied. Each entry points to the original review and its cited paper.
 
+## WebsiteBench: visual fidelity is not workflow correctness
+
+**Published on LinkedIn:** 2026-12-26
+
+This new preprint evaluates browser-only reconstruction of 70 full-stack websites with 46,916 hidden checks and a 16-hour per-task bound. Across the eight tested models, overall pass rates were 7.3–26.1%; the leading model passed 71.2% of single-request checks and 21.8% of browser workflow checks. These are reported results on a constrained benchmark, not independent replication or a universal ranking.
+
+A practical release checklist: verify critical end-to-end journeys, authorization boundaries, persistent state, and recovery after partial failure; record pass/fail evidence separately from screenshots. Measure successful workflows, not just visual similarity.
+
+[Original review](https://www.linkedin.com/feed/update/urn:li:share:7542535970164822016/) · [Primary source](https://arxiv.org/abs/2612.39766v1) · [Benchmark](https://website-bench.com/)
+
 ## QDA: checkpoint storage versus deployment quality
 
 **Published on LinkedIn:** 2 days before 2026-12-26 (relative timestamp observed)
