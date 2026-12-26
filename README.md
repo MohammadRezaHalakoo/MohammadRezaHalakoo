@@ -30,6 +30,8 @@ I design and evaluate practical AI systems, with a focus on Persian speech intel
 
 ## Research and education
 
+[Research review archive: ten source-linked notes](research/README.md) · [Kaggle](https://www.kaggle.com/asheghsadwarrior)
+
 - M.Sc. studies in Artificial Intelligence and Robotics.
 - Persian speech recognition, applied language models and reliable agent engineering.
 - [Research & publications](https://mohammadrezahalakoo.github.io/research/) · [Text-to-SQL case study](https://mohammadrezahalakoo.github.io/case-studies/text-to-sql/) · [RAG case study](https://mohammadrezahalakoo.github.io/case-studies/rag/)
