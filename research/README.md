@@ -1,0 +1,94 @@
+# Research review archive
+
+MohammadReza Halakoo · AI R&D Engineer
+
+Public research notes adapted from my published LinkedIn reviews. These are brief engineering perspectives, not claims of authorship of the underlying papers. Research-reported findings and practical questions are distinguished; no independent replication is implied. Each entry points to the original review and its cited paper.
+
+## QDA: checkpoint storage versus deployment quality
+
+**Published on LinkedIn:** 2 days before 2026-12-26 (relative timestamp observed)
+
+Compare storage with quality and latency; the reported 40% storage saving on GLM-5.3-Flash is not a VRAM or throughput measurement. Evaluate held-out accuracy, p95 latency and cost per valid answer.
+
+[Original review](https://www.linkedin.com/feed/update/urn:li:share:7541493194543427585/) · [Primary source cited in review](https://arxiv.org/abs/2611.23388v1)
+
+## When AI agents fail: the model or the harness?
+
+**Published on LinkedIn:** 2026-12-23
+
+Model rankings can change across harnesses in reported experiments. Hold tasks, budget and model constant and test valid completion, tokens per successful task, latency and recovery.
+
+[Original review](https://www.linkedin.com/pulse/when-ai-agents-fail-model-harness-mohammadreza-halakoo-jszje/) · [Primary source cited in review](https://arxiv.org/abs/2610.32483v1)
+
+## Open ASR Leaderboard: what should Persian Whisper actually measure?
+
+**Published on LinkedIn:** 2026-12-22
+
+Evaluate representative speech across utterances, long meetings, speakers and noise. Fine-tuning does not guarantee improvement. Use comparable WER/CER, speed and robust validation.
+
+[Original review](https://www.linkedin.com/pulse/open-asr-leaderboard-what-should-persian-whisper-actually-halakoo-ngr8e/) · [Primary source cited in review](https://arxiv.org/abs/2510.06961v4)
+
+## ProAct: agentic lookahead in interactive environments
+
+**Published on LinkedIn:** 2026-02-07
+
+Grounded search trajectories and a Monte Carlo critic motivate multi-turn reinforcement learning. Broader real-world tool tasks need separate validation.
+
+[Original review](https://www.linkedin.com/pulse/proact-agentic-lookahead-interactive-environments-halakoo-2tive/) · [Primary source cited in review](https://arxiv.org/abs/2602.05327)
+
+## Spatia: spatially aware representations
+
+**Published on LinkedIn:** 2025-12-27
+
+Explicit geometric relationships can improve spatially sensitive tasks; measure overhead and generalization to unseen layouts before deployment.
+
+[Original review](https://www.linkedin.com/pulse/spatia-learning-spatially-aware-representations-better-halakoo-pcp8e/) · [Primary source cited in review](https://arxiv.org/abs/2512.15716)
+
+## DentalGPT: domain-specific multimodal reasoning
+
+**Published on LinkedIn:** 2025-12-15
+
+Reported specialist benchmark gains motivate further work, not clinical use. Clinical validation, human oversight and reproducibility remain important.
+
+[Original review](https://www.linkedin.com/pulse/dentalgpt-can-domain-specific-mllms-finally-reason-like-halakoo-7tzie/) · [Primary source cited in review](https://arxiv.org/abs/2512.11558)
+
+## DAComp: end-to-end data agents
+
+**Published on LinkedIn:** 2025-12-09
+
+Assess data engineering and analysis as a lifecycle, not just toy SQL. Verify pipeline integrity and metric correctness with human review.
+
+[Original review](https://www.linkedin.com/pulse/dacomp-can-llm-data-agents-really-handle-end-to-end-halakoo-nrqje/) · [Primary source cited in review](https://arxiv.org/abs/2512.04324)
+
+## Qwen3-VL: unified vision–language modeling
+
+**Published on LinkedIn:** 2025-12-08
+
+OCR, charts, images and video offer one modeling interface. Real deployment requires latency, hardware and reproduction evidence.
+
+[Original review](https://www.linkedin.com/pulse/qwen3-vl-how-far-can-unified-visionlanguage-model-go-halakoo-gu5re/) · [Primary source cited in review](https://arxiv.org/pdf/2511.21631)
+
+## PaperDebugger: in-editor LLM agents for academic writing
+
+**Published on LinkedIn:** 2025-12-07
+
+Multi-agent critique and literature tools can suggest auditable patches; early telemetry is not controlled quality evidence. Protect manuscript privacy.
+
+[Original review](https://www.linkedin.com/pulse/paperdebugger-can-in-editor-llm-agents-finally-fix-academic-halakoo-mwy2e/) · [Primary source cited in review](https://arxiv.org/abs/2512.02589)
+
+## Agent0-VL: self-checking vision–language agents
+
+**Published on LinkedIn:** 2025-12-02
+
+Solver–verifier loops use tools to ground checks and repair. Test tool reliability, latency, sandboxing and generalization beyond math-focused tasks.
+
+[Original review](https://www.linkedin.com/pulse/agent0-vl-can-vision-language-agents-teach-themselves-halakoo-ytubf/) · [Primary source cited in review](https://arxiv.org/abs/2511.19900)
+
+## Reuse and validation
+
+- Use the original LinkedIn permalink as the deduplication key. Publish only after verifying the original post was public and author-owned.
+- Include the paper/model source, a limitation, and a practical next experiment. Do not copy copyrighted paper text or employer data.
+- For a reproducible notebook, provide self-contained public or synthetic inputs, transparent evaluation, expected outputs and dependencies; state whether execution was performed. No promotional-only notebook or vote requests.
+- Maintain source links, corrections and dates. Research-review notes are not financial, medical or clinical advice.
+
+[Portfolio](https://mohammadrezahalakoo.github.io/) · [Hugging Face](https://huggingface.co/MohammadReza-Halakoo) · [Kaggle](https://www.kaggle.com/asheghsadwarrior)
