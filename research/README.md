@@ -10,7 +10,7 @@ Public research notes adapted from my published LinkedIn reviews. These are brie
 
 Proposed practical gate: pair comparable tasks under fixed model, budget and verifier; log both skill-assisted and control outcomes; use independent executable tests for safety-critical regressions, and route inconclusive candidates back to review. Cost per valid result is an additional engineering metric, not a claim evaluated by this paper. Keep provenance and a rollback link. In one controlled optimistic-feedback comparison, the authors report retirement of 16/18 deliberately harmful skills versus 2/18 by the count baseline. This is condition-specific; held-out gains were not established.
 
-[Original LinkedIn review](https://www.linkedin.com/feed/update/urn:li:share:7542834100793921536/) · [Primary source](https://arxiv.org/abs/2612.38463v1)
+[Original LinkedIn review](https://www.linkedin.com/feed/update/urn:li:share:7542834100793921536/) · [Primary source](https://arxiv.org/abs/2612.38463v1) · [Kaggle companion lab (synthetic, native CPU run successful)](https://www.kaggle.com/code/asheghsadwarrior/paired-skill-audit-a-synthetic-teaching-lab)
 
 ## WebsiteBench: visual fidelity is not workflow correctness
 
