@@ -4,6 +4,14 @@ MohammadReza Halakoo · AI R&D Engineer
 
 Public research notes adapted from my published LinkedIn reviews. These are brief engineering perspectives, not claims of authorship of the underlying papers. Research-reported findings and practical questions are distinguished; no independent replication is implied. Each entry points to the original review and its cited paper.
 
+## Angle-Scheduled Muon: a fixed learning rate is not a fixed relative step
+
+**Published on LinkedIn:** 2026-12-28
+
+Huang et al., arXiv:2612.34357v1, specify the optimizer update-to-weight norm ratio independently of weight growth (Eq. 6–7). Their Table 1 FineWeb comparisons report mean validation NLL 3.2017 versus 3.1728 at 127M, and 3.0086 versus 2.8725 at 300M, over three seeds. Log matrix-level relative updates, model loss, elapsed time and peak memory under matched token, seed and hyperparameter budgets; larger-model performance remains an open question. These results are the authors’ measurements, not independent replication.
+
+[Original LinkedIn review](https://www.linkedin.com/posts/mohammadreza-halakoo_llmoptimization-aiengineering-deeplearning-share-7543206804135116800-qFfB/) · [Primary source](https://arxiv.org/abs/2612.34357v1)
+
 ## Skill Lock-In: a skill registry needs an exit policy
 
 **Published on LinkedIn:** 2026-12-27
