@@ -10,7 +10,7 @@ Public research notes adapted from my published LinkedIn reviews. These are brie
 
 Huang et al., arXiv:2612.34357v1, specify the optimizer update-to-weight norm ratio independently of weight growth (Eq. 6–7). Their Table 1 FineWeb comparisons report mean validation NLL 3.2017 versus 3.1728 at 127M, and 3.0086 versus 2.8725 at 300M, over three seeds. Log matrix-level relative updates, model loss, elapsed time and peak memory under matched token, seed and hyperparameter budgets; larger-model performance remains an open question. These results are the authors’ measurements, not independent replication.
 
-[Original LinkedIn review](https://www.linkedin.com/posts/mohammadreza-halakoo_llmoptimization-aiengineering-deeplearning-share-7543206804135116800-qFfB/) · [Primary source](https://arxiv.org/abs/2612.34357v1)
+[Original LinkedIn review](https://www.linkedin.com/posts/mohammadreza-halakoo_llmoptimization-aiengineering-deeplearning-share-7543206804135116800-qFfB/) · [Primary source](https://arxiv.org/abs/2612.34357v1) · [Kaggle companion lab (synthetic CPU test, not replication)](https://www.kaggle.com/code/asheghsadwarrior/asm-relative-update-size-synthetic-lab)
 
 ## Skill Lock-In: a skill registry needs an exit policy
 
