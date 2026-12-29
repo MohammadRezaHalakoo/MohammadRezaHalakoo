@@ -4,6 +4,14 @@ MohammadReza Halakoo · AI R&D Engineer
 
 Public research notes adapted from my published LinkedIn reviews. These are brief engineering perspectives, not claims of authorship of the underlying papers. Research-reported findings and practical questions are distinguished; no independent replication is implied. Each entry points to the original review and its cited paper.
 
+## MemoraX: memory quality begins at write time
+
+**Published on LinkedIn:** 2026-12-29
+
+You et al. (arXiv:2612.37536v1) investigate dedicated memory writers based on Qwen3.5-9B. On three internal monitoring sets, the authors report a 52.1% decrease in serialized memory tokens for Efficient Writer relative to Quality Writer, alongside a 3.13-point drop in mean offline QA. The reported compression is not an end-to-end inference cost or latency measurement. For a controlled follow-up, hold retrieval and the answer model fixed; compare writer variants on critical-fact retention, source attribution, stale-record handling and tokens per successful answer. This is a proposed evaluation, not independent replication.
+
+[Original LinkedIn review](https://www.linkedin.com/posts/mohammadreza-halakoo_agenticai-llmoptimization-memoryengineering-share-7542064878195245056-mdIi/) · [Primary source](https://arxiv.org/abs/2612.37536v1)
+
 ## Angle-Scheduled Muon: a fixed learning rate is not a fixed relative step
 
 **Published on LinkedIn:** 2026-12-28
