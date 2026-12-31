@@ -4,6 +4,22 @@ MohammadReza Halakoo · AI R&D Engineer
 
 Public research notes adapted from my published LinkedIn reviews. These are brief engineering perspectives, not claims of authorship of the underlying papers. Research-reported findings and practical questions are distinguished; no independent replication is implied. Each entry points to the original review and its cited paper.
 
+## Adaptive FCCA: allocate the rank budget where it matters
+
+**Published on LinkedIn:** 2026-12-31
+
+Mishra, Qian, Post and Knill (arXiv:2609.29800v1) study task-calibrated adaptation matrices: they freeze the selected subspaces and train the smaller cores, then distribute rank under a shared parameter budget. Table 2 reports Persian FLEURS WER of 15.74% for AR-FCCA, compared with 16.20% for fixed FCCA and 16.16% for LoRA-8, while full fine-tuning remains lower at 14.20%. The Persian gain has no significance marker. An evaluation suitable for deployment would measure speaker-disjoint noisy and dialect cohorts, CER, peak VRAM and real-time factor along with WER. Parameter count alone does not measure end-to-end cost; this is a proposed test, not a reproduced result.
+
+[Original LinkedIn review](https://www.linkedin.com/pulse/adaptive-fcca-can-whisper-learn-more-same-parameter-budget-halakoo-orlye/) · [Primary source](https://arxiv.org/abs/2609.29800v1)
+
+## RepeatMem: distinguish retrieval relevance from evidence completeness
+
+**Published on LinkedIn:** 2026-12-30
+
+An and Kim (arXiv:2612.34253v1) build an auxiliary posting index at memory-write time and compile retrieval scope as Boolean operations over indexed keys. On three benchmarks and three memory systems, the authors report better top-ten recall in all nine configurations and improved complete-set coverage in eight. Appendix A.5 identifies a fixed-budget fusion failure that can eject evidence previously retrieved. A useful follow-up would preserve source IDs across ranking, evaluate complete-set recall as well as answer accuracy, and verify that scope expansion respects authorization and deletion boundaries. Timing and model-judge findings are study-specific, not independent production measurements.
+
+[Original LinkedIn review](https://www.linkedin.com/pulse/when-retrieval-isnt-enough-repeatmem-scope-complete-agent-halakoo-701ue) · [Primary source](https://arxiv.org/abs/2612.34253v1)
+
 ## MemoraX: memory quality begins at write time
 
 **Published on LinkedIn:** 2026-12-29
