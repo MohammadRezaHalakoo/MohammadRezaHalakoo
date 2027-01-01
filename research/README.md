@@ -4,6 +4,14 @@ MohammadReza Halakoo · AI R&D Engineer
 
 Public research notes adapted from my published LinkedIn reviews. These are brief engineering perspectives, not claims of authorship of the underlying papers. Research-reported findings and practical questions are distinguished; no independent replication is implied. Each entry points to the original review and its cited paper.
 
+## HarnessTax: measure the harness, not just the model
+
+**Published on LinkedIn:** 2027-01-01
+
+HarnessTax (arXiv:2612.05657v1) compares agent harnesses across eight models and four coding benchmarks. In the reported Claude Fable 5 Terminal-Bench 4.0 comparison, Claude Code used 2.1× the cost of Pi without a statistically detectable success difference. This is not proof of equivalence, a universal saving or an independent replication. A useful engineering follow-up is to ablate tool schemas and subagent routing separately while keeping the model, task set and independent verifier fixed; report success and cost per verified successful task together.
+
+[Original LinkedIn review](https://www.linkedin.com/posts/mohammadreza-halakoo_agenticai-llmoptimization-harnessengineering-share-7544701755234607104-HxpU/) · [Primary source](https://arxiv.org/abs/2612.05657v1)
+
 ## Adaptive FCCA: allocate the rank budget where it matters
 
 **Published on LinkedIn:** 2026-12-31
