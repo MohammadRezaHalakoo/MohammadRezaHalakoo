@@ -4,6 +4,16 @@ MohammadReza Halakoo · AI R&D Engineer
 
 Public research notes adapted from my published LinkedIn reviews. These are brief engineering perspectives, not claims of authorship of the underlying papers. Research-reported findings and practical questions are distinguished; no independent replication is implied. Each entry points to the original review and its cited paper.
 
+## Enterprise Text-to-SQL: evaluate business correctness beyond table selection
+
+**Published on LinkedIn:** 2027-01-02
+
+Mukesh Kumar Singh's ERP Text-to-SQL study (arXiv:2612.28376v1) combines expert-reviewed business vocabulary, sparse/dense retrieval, a structured intent contract, deterministic SQL compilation and a locally trained 3B model. Table 7 reports 92% exact table selection and 98% revision-filter correctness for the hosted comparison and local runs, on 50 held-out questions from the studied ERP domain. Local column overlap remained 75% and 73%, respectively; both runs suffered entropy collapse. These are reported benchmark measurements, not independently replicated business-answer accuracy or evidence of cross-module generalization.
+
+My engineering takeaway: test result equivalence, required filters, read-only authorization and explicit abstention separately from syntactic validity. Compare the same held-out queries under matched policies and an independent verifier, with realistic schema ambiguity and column/filter mismatches. Do not equate exact table selection with a correct business answer or treat free-tier training as a general production cost guarantee.
+
+[Original LinkedIn review](https://www.linkedin.com/feed/update/urn:li:activity:7545054274054160384/) · [Primary source, Table 7](https://arxiv.org/html/2612.28376v1)
+
 ## HarnessTax: measure the harness, not just the model
 
 **Published on LinkedIn:** 2027-01-01
